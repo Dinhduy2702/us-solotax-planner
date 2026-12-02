@@ -44,7 +44,7 @@ window.SOLOTAX_CONFIG = {
       context: ["solo401k", "scorp"],
       badge: "Tax-Advantaged",
       title: "$0-Fee Solo 401(k) & SEP-IRA Brokerages (Fidelity / Schwab / Vanguard)",
-      summary: "Shelter up to $70,000+ of 2026 self-employed profit from federal income taxes while compounding in low-cost index ETFs.",
+      summary: "Shelter up to $72,000+ of 2026 self-employed profit from federal income taxes while compounding in low-cost index ETFs.",
       ctaLabel: "Compare Solo 401(k) Accounts",
       checklistTitle: "Solo 401(k) Dec 31 Deadline Checklist",
       checklist: [

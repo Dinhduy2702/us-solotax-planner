@@ -5,11 +5,11 @@
   const STATE_KEY = "solotax_us_state_v1";
   const CONFIG = window.SOLOTAX_CONFIG;
 
-  // 2026 IRS Thresholds
+  // 2026 IRS Thresholds (Rev. Proc. 2025-32 & Notice 2025-67)
   const SS_CAP_2026 = 184500;
   const SOLO401K_EMP_CAP = 24500;
-  const SOLO401K_TOTAL_CAP = 70000;
-  const CATCHUP_50 = 7500;
+  const SOLO401K_TOTAL_CAP = 72000;
+  const CATCHUP_50 = 8000;
   const CATCHUP_60_63 = 11250;
 
   const TOOL_META = {
@@ -321,7 +321,7 @@
     }
 
     const baseCombined = Math.min(SOLO401K_TOTAL_CAP, empPart + employerPart);
-    // Catch-up adds on top of the $70,000 combined cap (subject to earned income)
+    // Catch-up adds on top of the $72,000 combined cap (subject to earned income)
     const maxSolo = Math.min(income, baseCombined + (empPart > 0 || income > 0 ? Math.min(catchup, Math.max(0, income - baseCombined)) : 0));
     const displayEmployer = Math.max(0, Math.min(employerPart, SOLO401K_TOTAL_CAP - empPart));
     const taxSaved = maxSolo * bracket;
