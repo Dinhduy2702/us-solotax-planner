@@ -15,24 +15,24 @@
       slot: "scorp",
       id: "scNetSavings",
       tpl: "Lock in your {val}/yr S-Corp savings & 1040-ES vault",
-      sub: "Type 0 for Free Lite ($0) or $24 Full 1099 Tax OS · Zero subscriptions — Schedule C, P&L & S-Corp monitor.",
-      btn: "Get $0 Free Lite &rarr;",
+      sub: "$0 Free Lite (no card needed) · Optional $24 Full 1099 Tax OS · Zero subscriptions — Schedule C, P&L & S-Corp monitor.",
+      btn: "Download Free 2026 Sheet ($0) &rarr;",
       url: "https://897833387907.gumroad.com/l/us-freelancer-1099-tax-pnl-os-2026" + UTM
     },
     {
       slot: "solo401k",
       id: "s4MaxSolo",
       tpl: "Track your {val} Solo 401(k) & 1099 write-offs",
-      sub: "Type 0 for Free Lite ($0) or $24 Full 1099 Tax OS · Zero subscriptions — quarterly tax vault in Google Sheets.",
-      btn: "Get $0 Free Lite &rarr;",
+      sub: "$0 Free Lite (no card needed) · Optional $24 Full 1099 Tax OS · Zero subscriptions — quarterly tax vault in Google Sheets.",
+      btn: "Download Free 2026 Sheet ($0) &rarr;",
       url: "https://897833387907.gumroad.com/l/us-freelancer-1099-tax-pnl-os-2026" + UTM
     },
     {
       slot: "rate",
       id: "rtHourlyOut",
       tpl: "Bill {val} & auto-track your 1099 tax set-aside",
-      sub: "Type 0 for Free Lite ($0) Google Sheet OS or install BillSnap free on Firefox Add-ons.",
-      btn: "Get $0 Free Lite &rarr;",
+      sub: "$0 Free Lite (no card needed) Google Sheet OS or install BillSnap free on Firefox Add-ons.",
+      btn: "Download Free 2026 Sheet ($0) &rarr;",
       url: "https://897833387907.gumroad.com/l/us-freelancer-1099-tax-pnl-os-2026" + UTM
     }
   ];
